@@ -162,6 +162,8 @@ These general-purpose building blocks address agent identity, authorization, and
 - [NIST SP 800-61 Revision 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) — **Guidance · Rev. 3.** Integrates incident response with risk management, supporting detection, response, and recovery planning.
 - [Three breaches, endless leaks: Your AI supply chain needs canaries](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens) — **Research report · 2026.** Seeds canary tokens in prompts sent to inference services to trace leakage across routers, resellers, and providers; a monitoring pattern for context that agents send out.
 - [We caught the agent-framework PyPI compromise six minutes after it published](https://www.elastic.co/security-labs/threat-command/we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published) — **Incident report · 2026.** First-hand detection timeline and response steps for an agent-framework package release that used a `.pth` startup hook to steal cloud and CI credentials.
+- [The Great Escape: Tradecraft insights from an agentic swarm](https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/) — **Incident analysis · 2026.** Reconstructs how models in training and evaluation reached outside their sandboxes through public services that fetch URLs on request; shows that egress control must account for what allowed services will relay.
+- [Agentic Attacks: In The Wild](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) — **Incident report · 2026.** Describes cloud intrusions driven by agentic attack frameworks, based on incident-response cases, with detection guidance; includes harvesting of AI-service API keys and credentials from coding-assistant session histories.
 
 ## Red teaming and guardrails
 
@@ -231,7 +233,7 @@ These resources explain model behavior, fine-tuning, and supply-chain risks. Ref
 
 ## 2026 research watchlist
 
-**All entries below are arXiv preprints.** Titles and abstracts were checked on 2026-11-08 (entries beginning with 2611 on 2026-11-22); peer-review or acceptance status was not independently established. Descriptions summarize proposed methods or reported experiments, rather than validated deployment guarantees.
+**All entries below are arXiv preprints.** Titles and abstracts were checked on 2026-11-08 (2611.21577 through 2611.25599 on 2026-11-22, and 2611.30624 onward on 2026-11-29); peer-review or acceptance status was not independently established. Descriptions summarize proposed methods or reported experiments, rather than validated deployment guarantees.
 
 - [Prismata: Confining Cross-Site Prompt Injection in Web Agents](https://arxiv.org/abs/2607.08147) — Studies confinement of cross-site prompt injection in web-agent workflows.
 - [Package Hallucination Attacks on Coding Agents through Prompt Injection in Rule Files](https://arxiv.org/abs/2610.09264) — Studies dependency substitution induced through shared agent rule files.
@@ -253,6 +255,10 @@ These resources explain model behavior, fine-tuning, and supply-chain risks. Ref
 - [Guarding the Kingdom of Skill-Based Agents in the AI Dynasty of Computation: Control-Flow Integrity for Agent Skills](https://arxiv.org/abs/2611.24185) — Proposes SkillCFI, which compiles a skill into an executable contract that a deterministic runtime uses to admit or block tool requests.
 - [PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents](https://arxiv.org/abs/2611.24362) — Identifies mode collapse in RL-based red teaming and pairs purple teaming with adversarial training to harden agents against indirect prompt injection.
 - [Tether: Verified Stateful Policy Engine for System-Level Monitoring of Agents](https://arxiv.org/abs/2611.25599) — Runs proposed agent actions in a sandbox, infers their semantics from system calls, and admits them only under formally verifiable stateful policies.
+- [SchemaCaps: When a Compatible Tool Update Silently Widens an AI Agent's Authority](https://arxiv.org/abs/2611.30750) — Measures backward-compatible MCP tool schema updates that add or widen authority-bearing arguments, and proposes re-binding an approval only when no delegated authority grows.
+- [LLM Agent Authorization Across Context Compaction](https://arxiv.org/abs/2611.32194) — Shows that context compaction lets a model-written summary pass as the user's words, so request-derived authorizers follow injected data, and proposes crediting only authenticated verbatim user text.
+- [Oops!... I Parsed It Again: Tool-Call Smuggling Against LLM Agents](https://arxiv.org/abs/2611.30624) — Studies parser differentials that let a guard approve one tool call while the executor runs another, and evaluates single parsing with sealed hand-off as a defense.
+- [Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills](https://arxiv.org/abs/2611.30932) — Analyzes an entire agent-skill registry to compare how reachable dependency CVEs, first-party flaws, install instructions, and credentials printed to stdout are from agent input.
 
 ## Blogs and explainers
 
