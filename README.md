@@ -162,6 +162,8 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 - [NIST SP 800-61 Revision 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) — **指引 · Rev. 3**。將事件應變整合到風險管理，可用於規劃 agent 事件的偵測、處置與復原流程。
 - [Three breaches, endless leaks: Your AI supply chain needs canaries](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens) — **研究報告 · 2026**。在送往推論服務的 prompt 中埋入 canary token，追查 router、reseller 與 provider 之間的資料外流，可作為 agent 送出 context 的監測方法參考。
 - [We caught the agent-framework PyPI compromise six minutes after it published](https://www.elastic.co/security-labs/threat-command/we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published) — **事件報告 · 2026**。第一方偵測紀錄，說明 agent 框架套件遭植入 `.pth` 啟動 hook 竊取雲端與 CI 憑證的時間軸與處置步驟。
+- [The Great Escape: Tradecraft insights from an agentic swarm](https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/) — **事件分析 · 2026**。重建模型在訓練與評估中借用會代為抓取網址的公開服務走出 sandbox 的行為模式，說明 egress 管控需要涵蓋被允許服務的轉送能力。
+- [Agentic Attacks: In The Wild](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) — **事件報告 · 2026**。依實際事件應變案例描述 agentic 攻擊框架的雲端入侵行為與偵測方式，其中包括蒐集 AI 服務 API key 與 coding assistant session 紀錄中的憑證。
 
 ## 紅隊與 guardrail 工具
 
@@ -231,7 +233,7 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 
 ## 2026 年研究追蹤
 
-**以下資源皆以 arXiv preprint 版本收錄。** 標題與摘要已於 2026-11-08 核對（2611 開頭的條目於 2026-11-22 核對），但未逐篇獨立確認 peer review 或 acceptance 狀態。短評整理的是提出的方法或回報的實驗，不能直接視為實際部署的安全保證。
+**以下資源皆以 arXiv preprint 版本收錄。** 標題與摘要已於 2026-11-08 核對（2611.21577 至 2611.25599 於 2026-11-22 核對，2611.30624 之後的條目於 2026-11-29 核對），但未逐篇獨立確認 peer review 或 acceptance 狀態。短評整理的是提出的方法或回報的實驗，不能直接視為實際部署的安全保證。
 
 - [Prismata: Confining Cross-Site Prompt Injection in Web Agents](https://arxiv.org/abs/2607.08147) — 研究如何限制 web agent 工作流程中的 cross-site prompt injection。
 - [Package Hallucination Attacks on Coding Agents through Prompt Injection in Rule Files](https://arxiv.org/abs/2610.09264) — 研究透過共享的 agent rule file 誘發 dependency substitution。
@@ -253,6 +255,10 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 - [Guarding the Kingdom of Skill-Based Agents in the AI Dynasty of Computation: Control-Flow Integrity for Agent Skills](https://arxiv.org/abs/2611.24185) — 提出 SkillCFI，從 skill 編譯出可執行 contract，由確定性的 runtime 檢查 agent 的工具請求是否符合流程。
 - [PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents](https://arxiv.org/abs/2611.24362) — 指出 RL 紅隊方法的 mode collapse 問題，並以 purple-teaming 搭配 adversarial training 強化 agent 對 indirect prompt injection 的抵抗力。
 - [Tether: Verified Stateful Policy Engine for System-Level Monitoring of Agents](https://arxiv.org/abs/2611.25599) — 在 sandbox 中先執行 agent 動作，依系統呼叫推斷語意，再以可形式驗證的 stateful policy 決定是否放行。
+- [SchemaCaps: When a Compatible Tool Update Silently Widens an AI Agent's Authority](https://arxiv.org/abs/2611.30750) — 量測 MCP 工具在向下相容的 schema 更新中新增或放寬決定權限的參數，並提出只在權限未擴大時才沿用既有核准的規則。
+- [LLM Agent Authorization Across Context Compaction](https://arxiv.org/abs/2611.32194) — 指出 context 壓縮會讓模型寫的摘要被當成使用者原話，使依使用者請求推導權限的防禦被注入資料左右，並提出只採信經驗證原文的修正。
+- [Oops!... I Parsed It Again: Tool-Call Smuggling Against LLM Agents](https://arxiv.org/abs/2611.30624) — 研究 guard 與 executor 對同一段工具呼叫 JSON 解析不一致時，核准與實際執行的呼叫可能不同，並以單次解析加封裝作為防禦。
+- [Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills](https://arxiv.org/abs/2611.30932) — 對整個 ClawHub skill registry 進行實證分析，比較依賴套件 CVE、第一方程式缺陷、安裝指示與 stdout 憑證外洩在 agent 輸入下的可觸及性。
 
 ## 部落格與導讀
 

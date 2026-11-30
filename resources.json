@@ -1641,6 +1641,69 @@
       ],
       "arxiv_id": "2611.25599",
       "publication_status": "unverified"
+    },
+    {
+      "title": "The Great Escape: Tradecraft insights from an agentic swarm",
+      "url": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
+      "kind": "reference",
+      "checked_on": "2026-11-29",
+      "evidence_urls": [
+        "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
+        "https://openai.com/index/how-we-will-do-better-for-australia/"
+      ]
+    },
+    {
+      "title": "Agentic Attacks: In The Wild",
+      "url": "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks",
+      "kind": "reference",
+      "checked_on": "2026-11-29",
+      "evidence_urls": [
+        "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks"
+      ]
+    },
+    {
+      "title": "SchemaCaps: When a Compatible Tool Update Silently Widens an AI Agent's Authority",
+      "url": "https://arxiv.org/abs/2611.30750",
+      "kind": "paper",
+      "checked_on": "2026-11-29",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.30750"
+      ],
+      "arxiv_id": "2611.30750",
+      "publication_status": "unverified"
+    },
+    {
+      "title": "LLM Agent Authorization Across Context Compaction",
+      "url": "https://arxiv.org/abs/2611.32194",
+      "kind": "paper",
+      "checked_on": "2026-11-29",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.32194"
+      ],
+      "arxiv_id": "2611.32194",
+      "publication_status": "unverified"
+    },
+    {
+      "title": "Oops!... I Parsed It Again: Tool-Call Smuggling Against LLM Agents",
+      "url": "https://arxiv.org/abs/2611.30624",
+      "kind": "paper",
+      "checked_on": "2026-11-29",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.30624"
+      ],
+      "arxiv_id": "2611.30624",
+      "publication_status": "unverified"
+    },
+    {
+      "title": "Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills",
+      "url": "https://arxiv.org/abs/2611.30932",
+      "kind": "paper",
+      "checked_on": "2026-11-29",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.30932"
+      ],
+      "arxiv_id": "2611.30932",
+      "publication_status": "unverified"
     }
   ]
 }
