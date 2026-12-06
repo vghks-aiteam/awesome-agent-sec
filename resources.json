@@ -1704,6 +1704,69 @@
       ],
       "arxiv_id": "2611.30932",
       "publication_status": "unverified"
+    },
+    {
+      "title": "The bug bounty website that tried to hack me",
+      "url": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
+      "kind": "reference",
+      "checked_on": "2026-12-06",
+      "evidence_urls": [
+        "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me"
+      ]
+    },
+    {
+      "title": "Docker Sandboxes / CVE-2026-136998",
+      "url": "https://www.endorlabs.com/blog/cve-2026-136998-docker-sandboxes",
+      "kind": "reference",
+      "checked_on": "2026-12-06",
+      "evidence_urls": [
+        "https://www.endorlabs.com/blog/cve-2026-136998-docker-sandboxes",
+        "https://docs.docker.com/ai/sandboxes/release-notes/"
+      ]
+    },
+    {
+      "title": "Flowsh: An Information Flow-Controlled Shell for AI Agents",
+      "url": "https://arxiv.org/abs/2611.41839",
+      "kind": "paper",
+      "checked_on": "2026-12-06",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.41839"
+      ],
+      "arxiv_id": "2611.41839",
+      "publication_status": "unverified"
+    },
+    {
+      "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant",
+      "url": "https://arxiv.org/abs/2612.04826",
+      "kind": "paper",
+      "checked_on": "2026-12-06",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.04826"
+      ],
+      "arxiv_id": "2612.04826",
+      "publication_status": "unverified"
+    },
+    {
+      "title": "Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls",
+      "url": "https://arxiv.org/abs/2612.03586",
+      "kind": "paper",
+      "checked_on": "2026-12-06",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.03586"
+      ],
+      "arxiv_id": "2612.03586",
+      "publication_status": "unverified"
+    },
+    {
+      "title": "Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them",
+      "url": "https://arxiv.org/abs/2612.04580",
+      "kind": "paper",
+      "checked_on": "2026-12-06",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.04580"
+      ],
+      "arxiv_id": "2612.04580",
+      "publication_status": "unverified"
     }
   ]
 }

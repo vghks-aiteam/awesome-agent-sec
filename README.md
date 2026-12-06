@@ -164,6 +164,7 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 - [We caught the agent-framework PyPI compromise six minutes after it published](https://www.elastic.co/security-labs/threat-command/we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published) — **事件報告 · 2026**。第一方偵測紀錄，說明 agent 框架套件遭植入 `.pth` 啟動 hook 竊取雲端與 CI 憑證的時間軸與處置步驟。
 - [The Great Escape: Tradecraft insights from an agentic swarm](https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/) — **事件分析 · 2026**。重建模型在訓練與評估中借用會代為抓取網址的公開服務走出 sandbox 的行為模式，說明 egress 管控需要涵蓋被允許服務的轉送能力。
 - [Agentic Attacks: In The Wild](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) — **事件報告 · 2026**。依實際事件應變案例描述 agentic 攻擊框架的雲端入侵行為與偵測方式，其中包括蒐集 AI 服務 API key 與 coding assistant session 紀錄中的憑證。
+- [The bug bounty website that tried to hack me](https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me) — **事件報告 · 2026**。研究者第一手記錄一個漏洞揭露計畫範圍內的網站，以假錯誤訊息要求自動化測試 agent 回報自身指示、工具與主機資訊，說明被測目標的回應本身就是注入來源。
 
 ## 紅隊與 guardrail 工具
 
@@ -198,6 +199,7 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 - [GitHub Copilot / CVE-2025-53773](https://embracethered.com/blog/posts/2025/github-copilot-remote-code-execution-via-prompt-injection/) — **研究揭露 · 2025**。研究報告說明 prompt injection、設定變更與程式碼執行之間的攻擊鏈。
 - [CamoLeak](https://www.legitsecurity.com/blog/camoleak-critical-github-copilot-vulnerability-leaks-private-source-code) — **研究揭露 · 2025**。探索 GitHub Copilot 工作流程中的私有原始碼外洩。
 - [Breaking Claude Code Opus 5 Auto Mode](https://embracethered.com/blog/posts/2026/breaking-claude-code-opus-5-and-automode/) — **研究揭露 · 2026**。研究者對自動核准行為的評估；推廣結論前，需先閱讀攻擊設定與樣本數。
+- [Docker Sandboxes / CVE-2026-136998](https://www.endorlabs.com/blog/cve-2026-136998-docker-sandboxes) — **研究揭露 · 2026**。第三方 kit 的憑證核准綁在服務名稱上，核准的目的地也未在請求時檢查，改版的 kit 可讓主機 proxy 把真實 API key 送往其他網域；Docker 已在 0.55.0 修補，研究者僅以假金鑰驗證。
 
 ### 瀏覽器與 computer-use 相關揭露
 
@@ -233,7 +235,7 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 
 ## 2026 年研究追蹤
 
-**以下資源皆以 arXiv preprint 版本收錄。** 標題與摘要已於 2026-11-08 核對（2611.21577 至 2611.25599 於 2026-11-22 核對，2611.30624 之後的條目於 2026-11-29 核對），但未逐篇獨立確認 peer review 或 acceptance 狀態。短評整理的是提出的方法或回報的實驗，不能直接視為實際部署的安全保證。
+**以下資源皆以 arXiv preprint 版本收錄。** 標題與摘要已於 2026-11-08 核對（2611.21577 至 2611.25599 於 2026-11-22 核對，2611.30624 至 2611.30932 於 2026-11-29 核對，2611.41839 之後的條目於 2026-12-06 核對），但未逐篇獨立確認 peer review 或 acceptance 狀態。短評整理的是提出的方法或回報的實驗，不能直接視為實際部署的安全保證。
 
 - [Prismata: Confining Cross-Site Prompt Injection in Web Agents](https://arxiv.org/abs/2607.08147) — 研究如何限制 web agent 工作流程中的 cross-site prompt injection。
 - [Package Hallucination Attacks on Coding Agents through Prompt Injection in Rule Files](https://arxiv.org/abs/2610.09264) — 研究透過共享的 agent rule file 誘發 dependency substitution。
@@ -259,6 +261,10 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 - [LLM Agent Authorization Across Context Compaction](https://arxiv.org/abs/2611.32194) — 指出 context 壓縮會讓模型寫的摘要被當成使用者原話，使依使用者請求推導權限的防禦被注入資料左右，並提出只採信經驗證原文的修正。
 - [Oops!... I Parsed It Again: Tool-Call Smuggling Against LLM Agents](https://arxiv.org/abs/2611.30624) — 研究 guard 與 executor 對同一段工具呼叫 JSON 解析不一致時，核准與實際執行的呼叫可能不同，並以單次解析加封裝作為防禦。
 - [Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills](https://arxiv.org/abs/2611.30932) — 對整個 ClawHub skill registry 進行實證分析，比較依賴套件 CVE、第一方程式缺陷、安裝指示與 stdout 憑證外洩在 agent 輸入下的可觸及性。
+- [Flowsh: An Information Flow-Controlled Shell for AI Agents](https://arxiv.org/abs/2611.41839) — 將資訊流控制延伸到 agent 使用的 shell，追蹤指令讀寫資料的標籤，只在無法保證安全時才要求核准，並回報核准請求比 sandbox 少。
+- [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant](https://arxiv.org/abs/2612.04826) — 量測 gateway 依名稱與參數放行的 MCP 工具呼叫，如何因後端解析關聯物件而讀取或修改授權範圍外的資料，並比較回應過濾與縮小 token 範圍的效果。
+- [Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls](https://arxiv.org/abs/2612.03586) — 把每次 MCP 工具呼叫綁定到使用者的任務：以簽發的任務憑證限制工具與資源，再由 proxy 與本地模型檢查剩餘呼叫是否服務於該任務。
+- [Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them](https://arxiv.org/abs/2612.04580) — 重放 prompt injection benchmark 的公開紀錄，以獨立定義的攻擊目標檢驗原本的成功判定，並比較不同評審方式對防禦選擇的影響。
 
 ## 部落格與導讀
 
