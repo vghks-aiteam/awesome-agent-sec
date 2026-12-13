@@ -1767,6 +1767,47 @@
       ],
       "arxiv_id": "2612.04580",
       "publication_status": "unverified"
+    },
+    {
+      "title": "zotero-mcp-server 0.18.1: A Hijacked Maintainer Account Turned a Popular MCP Server Into a macOS and Windows Dropper",
+      "url": "https://www.endorlabs.com/learn/zotero-mcp-server-0-18-1-a-hijacked-maintainer-account-turned-a-popular-mcp-server-into-a-macos-and-windows-dropper",
+      "kind": "reference",
+      "checked_on": "2026-12-13",
+      "evidence_urls": [
+        "https://www.endorlabs.com/learn/zotero-mcp-server-0-18-1-a-hijacked-maintainer-account-turned-a-popular-mcp-server-into-a-macos-and-windows-dropper",
+        "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised"
+      ]
+    },
+    {
+      "title": "PostHog got attacked. Here's what we're doing about it",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "kind": "reference",
+      "checked_on": "2026-12-13",
+      "evidence_urls": [
+        "https://posthog.com/blog/posthog-attack-dec-2026"
+      ]
+    },
+    {
+      "title": "Authorizing Agent Tool Calls on Clean Model State",
+      "url": "https://arxiv.org/abs/2612.15274",
+      "kind": "paper",
+      "checked_on": "2026-12-13",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.15274"
+      ],
+      "arxiv_id": "2612.15274",
+      "publication_status": "unverified"
+    },
+    {
+      "title": "Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner",
+      "url": "https://arxiv.org/abs/2612.16868",
+      "kind": "paper",
+      "checked_on": "2026-12-13",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.16868"
+      ],
+      "arxiv_id": "2612.16868",
+      "publication_status": "unverified"
     }
   ]
 }
