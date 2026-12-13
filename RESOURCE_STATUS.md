@@ -4,7 +4,7 @@
 
 本表由 `resources.json` 產生。更新資料後執行 `python3 check_catalog.py --write-status`。 / Generated from `resources.json`.
 
-收錄 157 個來源 URL；其中 80 篇 arXiv 論文有 8 篇已找到正式出版紀錄，其餘明列未確認。 / 8 of 80 papers have verified publication records.
+收錄 161 個來源 URL；其中 82 篇 arXiv 論文有 8 篇已找到正式出版紀錄，其餘明列未確認。 / 8 of 82 papers have verified publication records.
 
 - 「未確認 / Unverified」表示未獨立確認正式出版狀態，不代表已被拒絕或沒有通過 peer review。
 - Publisher index 表示核對官方搜尋索引中的出版 metadata；當時直接讀取頁面可能遇到 403 或 timeout。未進行論文結果重現。
@@ -96,6 +96,8 @@
 | [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant](https://arxiv.org/abs/2612.04826) | 未確認 / Unverified | — | [arXiv](https://arxiv.org/abs/2612.04826) | 2026-12-06 |
 | [Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls](https://arxiv.org/abs/2612.03586) | 未確認 / Unverified | — | [arXiv](https://arxiv.org/abs/2612.03586) | 2026-12-06 |
 | [Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them](https://arxiv.org/abs/2612.04580) | 未確認 / Unverified | — | [arXiv](https://arxiv.org/abs/2612.04580) | 2026-12-06 |
+| [Authorizing Agent Tool Calls on Clean Model State](https://arxiv.org/abs/2612.15274) | 未確認 / Unverified | — | [arXiv](https://arxiv.org/abs/2612.15274) | 2026-12-13 |
+| [Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner](https://arxiv.org/abs/2612.16868) | 未確認 / Unverified | — | [arXiv](https://arxiv.org/abs/2612.16868) | 2026-12-13 |
 
 ## 工具與模型 / Tools and models
 

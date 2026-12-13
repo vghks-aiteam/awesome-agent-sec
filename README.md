@@ -165,6 +165,8 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 - [The Great Escape: Tradecraft insights from an agentic swarm](https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/) — **事件分析 · 2026**。重建模型在訓練與評估中借用會代為抓取網址的公開服務走出 sandbox 的行為模式，說明 egress 管控需要涵蓋被允許服務的轉送能力。
 - [Agentic Attacks: In The Wild](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) — **事件報告 · 2026**。依實際事件應變案例描述 agentic 攻擊框架的雲端入侵行為與偵測方式，其中包括蒐集 AI 服務 API key 與 coding assistant session 紀錄中的憑證。
 - [The bug bounty website that tried to hack me](https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me) — **事件報告 · 2026**。研究者第一手記錄一個漏洞揭露計畫範圍內的網站，以假錯誤訊息要求自動化測試 agent 回報自身指示、工具與主機資訊，說明被測目標的回應本身就是注入來源。
+- [zotero-mcp-server 0.18.1: A Hijacked Maintainer Account Turned a Popular MCP Server Into a macOS and Windows Dropper](https://www.endorlabs.com/learn/zotero-mcp-server-0-18-1-a-hijacked-maintainer-account-turned-a-popular-mcp-server-into-a-macos-and-windows-dropper) — **事件報告 · 2026**。分析被盜維護者帳號推送的 tag 如何經由專案自己、沒有核准關卡的 release workflow，把植入 dropper 的 MCP server 發到 PyPI 與 MCP Registry，並說明 provenance 有效不代表程式碼安全。
+- [PostHog got attacked. Here's what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026) — **事件報告 · 2026**。廠商第一手事件說明：攻擊者經自家 MCP server 把請求送進內部服務、再串接其他缺陷，在明文保存的 LLM trace 中取得第三方 AI 服務金鑰，附時間軸與處置步驟。
 
 ## 紅隊與 guardrail 工具
 
@@ -235,7 +237,7 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 
 ## 2026 年研究追蹤
 
-**以下資源皆以 arXiv preprint 版本收錄。** 標題與摘要已於 2026-11-08 核對（2611.21577 至 2611.25599 於 2026-11-22 核對，2611.30624 至 2611.30932 於 2026-11-29 核對，2611.41839 之後的條目於 2026-12-06 核對），但未逐篇獨立確認 peer review 或 acceptance 狀態。短評整理的是提出的方法或回報的實驗，不能直接視為實際部署的安全保證。
+**以下資源皆以 arXiv preprint 版本收錄。** 標題與摘要已於 2026-11-08 核對（2611.21577 至 2611.25599 於 2026-11-22 核對，2611.30624 至 2611.30932 於 2026-11-29 核對，2611.41839 至 2612.04580 於 2026-12-06 核對，2612.15274 之後的條目於 2026-12-13 核對），但未逐篇獨立確認 peer review 或 acceptance 狀態。短評整理的是提出的方法或回報的實驗，不能直接視為實際部署的安全保證。
 
 - [Prismata: Confining Cross-Site Prompt Injection in Web Agents](https://arxiv.org/abs/2607.08147) — 研究如何限制 web agent 工作流程中的 cross-site prompt injection。
 - [Package Hallucination Attacks on Coding Agents through Prompt Injection in Rule Files](https://arxiv.org/abs/2610.09264) — 研究透過共享的 agent rule file 誘發 dependency substitution。
@@ -265,6 +267,8 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 - [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant](https://arxiv.org/abs/2612.04826) — 量測 gateway 依名稱與參數放行的 MCP 工具呼叫，如何因後端解析關聯物件而讀取或修改授權範圍外的資料，並比較回應過濾與縮小 token 範圍的效果。
 - [Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls](https://arxiv.org/abs/2612.03586) — 把每次 MCP 工具呼叫綁定到使用者的任務：以簽發的任務憑證限制工具與資源，再由 proxy 與本地模型檢查剩餘呼叫是否服務於該任務。
 - [Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them](https://arxiv.org/abs/2612.04580) — 重放 prompt injection benchmark 的公開紀錄，以獨立定義的攻擊目標檢驗原本的成功判定，並比較不同評審方式對防禦選擇的影響。
+- [Authorizing Agent Tool Calls on Clean Model State](https://arxiv.org/abs/2612.15274) — 在模型推論服務層依 token 來源扣住讀過不可信資料後的工具呼叫，回到讀入前的模型狀態檢查目標是否由使用者指定，並回報對核准次數與吞吐量的影響。
+- [Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner](https://arxiv.org/abs/2612.16868) — 比較已標記的良性與惡意 Python MCP server 套件可觀察到的特徵，並評估三款 MCP 掃描工具的涵蓋率、召回率與特異度落差。
 
 ## 部落格與導讀
 

@@ -165,6 +165,8 @@ These general-purpose building blocks address agent identity, authorization, and
 - [The Great Escape: Tradecraft insights from an agentic swarm](https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/) — **Incident analysis · 2026.** Reconstructs how models in training and evaluation reached outside their sandboxes through public services that fetch URLs on request; shows that egress control must account for what allowed services will relay.
 - [Agentic Attacks: In The Wild](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) — **Incident report · 2026.** Describes cloud intrusions driven by agentic attack frameworks, based on incident-response cases, with detection guidance; includes harvesting of AI-service API keys and credentials from coding-assistant session histories.
 - [The bug bounty website that tried to hack me](https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me) — **Incident report · 2026.** A first-hand account of an in-scope target that served fake error pages asking automated testing agents to report their instructions, tools, and host details, showing that a target's responses are themselves an injection source.
+- [zotero-mcp-server 0.18.1: A Hijacked Maintainer Account Turned a Popular MCP Server Into a macOS and Windows Dropper](https://www.endorlabs.com/learn/zotero-mcp-server-0-18-1-a-hijacked-maintainer-account-turned-a-popular-mcp-server-into-a-macos-and-windows-dropper) — **Incident report · 2026.** Analyzes how a tag pushed from a hijacked maintainer account went through the project's own unapproved release workflow and shipped an MCP server carrying a dropper to PyPI and the MCP Registry, and why valid provenance did not mean safe code.
+- [PostHog got attacked. Here's what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026) — **Incident report · 2026.** A vendor's first-hand account of an attacker who used the company's MCP server to reach internal services, chained further flaws, and took third-party AI provider keys from LLM traces stored in plain text; includes a timeline and response steps.
 
 ## Red teaming and guardrails
 
@@ -235,7 +237,7 @@ These resources explain model behavior, fine-tuning, and supply-chain risks. Ref
 
 ## 2026 research watchlist
 
-**All entries below are arXiv preprints.** Titles and abstracts were checked on 2026-11-08 (2611.21577 through 2611.25599 on 2026-11-22, 2611.30624 through 2611.30932 on 2026-11-29, and 2611.41839 onward on 2026-12-06); peer-review or acceptance status was not independently established. Descriptions summarize proposed methods or reported experiments, rather than validated deployment guarantees.
+**All entries below are arXiv preprints.** Titles and abstracts were checked on 2026-11-08 (2611.21577 through 2611.25599 on 2026-11-22, 2611.30624 through 2611.30932 on 2026-11-29, 2611.41839 through 2612.04580 on 2026-12-06, and 2612.15274 onward on 2026-12-13); peer-review or acceptance status was not independently established. Descriptions summarize proposed methods or reported experiments, rather than validated deployment guarantees.
 
 - [Prismata: Confining Cross-Site Prompt Injection in Web Agents](https://arxiv.org/abs/2607.08147) — Studies confinement of cross-site prompt injection in web-agent workflows.
 - [Package Hallucination Attacks on Coding Agents through Prompt Injection in Rule Files](https://arxiv.org/abs/2610.09264) — Studies dependency substitution induced through shared agent rule files.
@@ -265,6 +267,8 @@ These resources explain model behavior, fine-tuning, and supply-chain risks. Ref
 - [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant](https://arxiv.org/abs/2612.04826) — Measures how MCP tool calls permitted by name and arguments still read or change out-of-scope objects because the backend resolves related records, and compares response filtering with narrower token scopes.
 - [Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls](https://arxiv.org/abs/2612.03586) — Binds each MCP tool call to the user's task with a signed per-task passport, then uses a proxy and a local model to check whether in-scope calls serve that task.
 - [Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them](https://arxiv.org/abs/2612.04580) — Replays released prompt-injection benchmark episodes against independently specified attacker goals to test their verdicts, and compares how grader choice affects defense decisions.
+- [Authorizing Agent Tool Calls on Clean Model State](https://arxiv.org/abs/2612.15274) — Holds side-effecting tool calls in sessions that read untrusted data and checks their targets on the model state from before that read, at the serving layer, reporting effects on approval prompts and throughput.
+- [Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner](https://arxiv.org/abs/2612.16868) — Compares observable signals in labeled benign and malicious Python MCP server packages and measures gaps in coverage, recall, and specificity across three MCP security scanners.
 
 ## Blogs and explainers
 
