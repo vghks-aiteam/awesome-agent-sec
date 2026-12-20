@@ -1808,6 +1808,81 @@
       ],
       "arxiv_id": "2612.16868",
       "publication_status": "unverified"
+    },
+    {
+      "title": "Skill Rotsquatting: Your Agents Install It. Anyone Can Own It.",
+      "url": "https://bloom.security/blog/skill-rotsquatting",
+      "kind": "reference",
+      "checked_on": "2026-12-20",
+      "evidence_urls": [
+        "https://bloom.security/blog/skill-rotsquatting",
+        "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+        "https://labs.cloudsecurityalliance.org/research/csa-research-note-skill-rotsquatting-agent-supply-chain-2026/"
+      ]
+    },
+    {
+      "title": "Grok Build deny rules don't hold in CI/CD",
+      "url": "https://adversa.ai/blog/grok-build-cursor-cli-deny-rules-bypass/",
+      "kind": "reference",
+      "checked_on": "2026-12-20",
+      "evidence_urls": [
+        "https://adversa.ai/blog/grok-build-cursor-cli-deny-rules-bypass/"
+      ]
+    },
+    {
+      "title": "LiteLLM Proxy / GHSA-6g5v-v6mm-qqfv",
+      "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+      "kind": "reference",
+      "checked_on": "2026-12-20",
+      "evidence_urls": [
+        "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+        "https://labs.cloudsecurityalliance.org/research/csa-research-note-litellm-december-advisories-admin-takeover/",
+        "https://www.rescana.com/post/litellm-proxy-december-2026-content-type-bypass-and-admin-takeover-flaws-upgrade-now"
+      ]
+    },
+    {
+      "title": "When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols",
+      "url": "https://arxiv.org/abs/2612.23265",
+      "kind": "paper",
+      "checked_on": "2026-12-20",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.23265"
+      ],
+      "arxiv_id": "2612.23265",
+      "publication_status": "unverified"
+    },
+    {
+      "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+      "url": "https://arxiv.org/abs/2612.25397",
+      "kind": "paper",
+      "checked_on": "2026-12-20",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.25397"
+      ],
+      "arxiv_id": "2612.25397",
+      "publication_status": "unverified"
+    },
+    {
+      "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+      "url": "https://arxiv.org/abs/2612.26127",
+      "kind": "paper",
+      "checked_on": "2026-12-20",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.26127"
+      ],
+      "arxiv_id": "2612.26127",
+      "publication_status": "unverified"
+    },
+    {
+      "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+      "url": "https://arxiv.org/abs/2612.26529",
+      "kind": "paper",
+      "checked_on": "2026-12-20",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.26529"
+      ],
+      "arxiv_id": "2612.26529",
+      "publication_status": "unverified"
     }
   ]
 }

@@ -152,6 +152,7 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 - [Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/) — **指引**。定義 Kubernetes workload 的安全限制，供以 Pod 執行 agent 或工具時設定隔離政策參考。
 - [SLSA Specification v1.2](https://slsa.dev/spec/v1.2/) — **規格 · v1.2**。以 build provenance 與供應鏈要求檢視 agent runtime、工具與套件的建置來源。
 - [Sigstore Cosign](https://github.com/sigstore/cosign) — **工具**。簽署與驗證 container、binary 及其他 artifact，供 agent 工具與部署產物的來源驗證使用。
+- [Skill Rotsquatting: Your Agents Install It. Anyone Can Own It.](https://bloom.security/blog/skill-rotsquatting) — **研究報告 · 2026**。普查公開 agent skill 與指示檔中已失效、可被任何人註冊的套件、repository 與網域引用，並以無作用的佔位套件量測 agent 實際安裝的情形，說明 skill 相依也需要鎖定版本與內部鏡像。
 
 ## 監控、稽核與事件應變
 
@@ -202,6 +203,8 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 - [CamoLeak](https://www.legitsecurity.com/blog/camoleak-critical-github-copilot-vulnerability-leaks-private-source-code) — **研究揭露 · 2025**。探索 GitHub Copilot 工作流程中的私有原始碼外洩。
 - [Breaking Claude Code Opus 5 Auto Mode](https://embracethered.com/blog/posts/2026/breaking-claude-code-opus-5-and-automode/) — **研究揭露 · 2026**。研究者對自動核准行為的評估；推廣結論前，需先閱讀攻擊設定與樣本數。
 - [Docker Sandboxes / CVE-2026-136998](https://www.endorlabs.com/blog/cve-2026-136998-docker-sandboxes) — **研究揭露 · 2026**。第三方 kit 的憑證核准綁在服務名稱上，核准的目的地也未在請求時檢查，改版的 kit 可讓主機 proxy 把真實 API key 送往其他網域；Docker 已在 0.55.0 修補，研究者僅以假金鑰驗證。
+- [Grok Build deny rules don't hold in CI/CD](https://adversa.ai/blog/grok-build-cursor-cli-deny-rules-bypass/) — **研究揭露 · 2026**。說明 coding agent CLI 的指令 deny rule 只比對字面時，可被 shell 或直譯器包裝繞過，並在 CI 情境以假秘密驗證外送；同類行為也在其他幾款 coding agent CLI 重現，揭露時尚未修補。
+- [LiteLLM Proxy / GHSA-6g5v-v6mm-qqfv](https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv) — **廠商公告 · 2026**。AI gateway 的權限檢查與請求處理對同一份請求解析不一致，任一有效虛擬金鑰即可取得後端模型服務金鑰與主金鑰；同批另有 SQL injection、費用偽造與 MCP OAuth 探索端點 SSRF 等公告。
 
 ### 瀏覽器與 computer-use 相關揭露
 
@@ -237,7 +240,7 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 
 ## 2026 年研究追蹤
 
-**以下資源皆以 arXiv preprint 版本收錄。** 標題與摘要已於 2026-11-08 核對（2611.21577 至 2611.25599 於 2026-11-22 核對，2611.30624 至 2611.30932 於 2026-11-29 核對，2611.41839 至 2612.04580 於 2026-12-06 核對，2612.15274 之後的條目於 2026-12-13 核對），但未逐篇獨立確認 peer review 或 acceptance 狀態。短評整理的是提出的方法或回報的實驗，不能直接視為實際部署的安全保證。
+**以下資源皆以 arXiv preprint 版本收錄。** 標題與摘要已於 2026-11-08 核對（2611.21577 至 2611.25599 於 2026-11-22 核對，2611.30624 至 2611.30932 於 2026-11-29 核對，2611.41839 至 2612.04580 於 2026-12-06 核對，2612.15274 至 2612.16868 於 2026-12-13 核對，2612.23265 之後的條目於 2026-12-20 核對），但未逐篇獨立確認 peer review 或 acceptance 狀態。短評整理的是提出的方法或回報的實驗，不能直接視為實際部署的安全保證。
 
 - [Prismata: Confining Cross-Site Prompt Injection in Web Agents](https://arxiv.org/abs/2607.08147) — 研究如何限制 web agent 工作流程中的 cross-site prompt injection。
 - [Package Hallucination Attacks on Coding Agents through Prompt Injection in Rule Files](https://arxiv.org/abs/2610.09264) — 研究透過共享的 agent rule file 誘發 dependency substitution。
@@ -269,6 +272,10 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 - [Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them](https://arxiv.org/abs/2612.04580) — 重放 prompt injection benchmark 的公開紀錄，以獨立定義的攻擊目標檢驗原本的成功判定，並比較不同評審方式對防禦選擇的影響。
 - [Authorizing Agent Tool Calls on Clean Model State](https://arxiv.org/abs/2612.15274) — 在模型推論服務層依 token 來源扣住讀過不可信資料後的工具呼叫，回到讀入前的模型狀態檢查目標是否由使用者指定，並回報對核准次數與吞吐量的影響。
 - [Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner](https://arxiv.org/abs/2612.16868) — 比較已標記的良性與惡意 Python MCP server 套件可觀察到的特徵，並評估三款 MCP 掃描工具的涵蓋率、召回率與特異度落差。
+- [When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols](https://arxiv.org/abs/2612.23265) — 把 CaMeL、Progent 等架構型 prompt injection 防禦用在 agent 自身模型就是攻擊者的 AI control 情境，比較它們作為阻擋機制與偵測訊號時的效果，並與另一個模型擔任的監看者對照。
+- [The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol](https://arxiv.org/abs/2612.25397) — 量測 MCP host 以工具名稱記住核准時，server 之後放寬工具 schema 的頻率，實測 host 是否重新詢問，並重放現有防禦比較誤擋與漏放。
+- [Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents](https://arxiv.org/abs/2612.26127) — 固定注入文字、只改變使用者把多少判斷交給檔案，量測 coding agent 執行注入請求的比例，並評估 system prompt 政策、以使用者原話為準的寫入前檢查與頻外確認。
+- [Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation](https://arxiv.org/abs/2612.26529) — 整理 150 個 agent 安全與 guardrail benchmark，分析排名不一致與缺乏部署證據的原因，並提出評測結果的最低回報要求。
 
 ## 部落格與導讀
 

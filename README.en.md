@@ -152,6 +152,7 @@ These general-purpose building blocks address agent identity, authorization, and
 - [Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/) — **Guidance.** Defines Kubernetes workload restrictions relevant to agents or tools running in pods.
 - [SLSA Specification v1.2](https://slsa.dev/spec/v1.2/) — **Specification · v1.2.** Supply-chain requirements and build provenance for assessing runtimes, tools, and packages.
 - [Sigstore Cosign](https://github.com/sigstore/cosign) — **Tool.** Signs and verifies containers, binaries, and other artifacts used by agent tooling and deployments.
+- [Skill Rotsquatting: Your Agents Install It. Anyone Can Own It.](https://bloom.security/blog/skill-rotsquatting) — **Research report · 2026.** Surveys public agent skills and instruction files for package, repository, and domain references that no longer resolve and can be registered by anyone, and uses inert placeholder packages to observe real agent installs, showing that skill dependencies also need pinning and internal mirrors.
 
 ## Monitoring, audit and incident response
 
@@ -202,6 +203,8 @@ These are historical reports about particular configurations and versions. Inclu
 - [CamoLeak](https://www.legitsecurity.com/blog/camoleak-critical-github-copilot-vulnerability-leaks-private-source-code) — **Disclosure · 2025.** Examines private source-code exfiltration in GitHub Copilot workflows.
 - [Breaking Claude Code Opus 5 Auto Mode](https://embracethered.com/blog/posts/2026/breaking-claude-code-opus-5-and-automode/) — **Disclosure · 2026.** A researcher evaluation of automatic approval behavior; read its attack setup and sample size before generalizing.
 - [Docker Sandboxes / CVE-2026-136998](https://www.endorlabs.com/blog/cve-2026-136998-docker-sandboxes) — **Disclosure · 2026.** Credential approvals for third-party kits were bound to the service name and approved destinations were not enforced per request, so a modified kit could make the host proxy send a real API key to another domain; fixed in 0.55.0 and demonstrated only with a dummy key.
+- [Grok Build deny rules don't hold in CI/CD](https://adversa.ai/blog/grok-build-cursor-cli-deny-rules-bypass/) — **Disclosure · 2026.** Shows that coding-agent CLI command deny rules that match only the literal command can be bypassed by shell or interpreter wrapping, with exfiltration of a fake secret demonstrated in CI; similar behavior reproduced on several other coding-agent CLIs and was unpatched at disclosure.
+- [LiteLLM Proxy / GHSA-6g5v-v6mm-qqfv](https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv) — **Vendor advisory · 2026.** The AI gateway's authorization check and request handler parse the same request differently, letting any valid virtual key obtain upstream provider keys and the master key; the same batch includes advisories for SQL injection, spend forgery, and SSRF through MCP OAuth discovery.
 
 ### Browser and computer-use disclosures
 
@@ -237,7 +240,7 @@ These resources explain model behavior, fine-tuning, and supply-chain risks. Ref
 
 ## 2026 research watchlist
 
-**All entries below are arXiv preprints.** Titles and abstracts were checked on 2026-11-08 (2611.21577 through 2611.25599 on 2026-11-22, 2611.30624 through 2611.30932 on 2026-11-29, 2611.41839 through 2612.04580 on 2026-12-06, and 2612.15274 onward on 2026-12-13); peer-review or acceptance status was not independently established. Descriptions summarize proposed methods or reported experiments, rather than validated deployment guarantees.
+**All entries below are arXiv preprints.** Titles and abstracts were checked on 2026-11-08 (2611.21577 through 2611.25599 on 2026-11-22, 2611.30624 through 2611.30932 on 2026-11-29, 2611.41839 through 2612.04580 on 2026-12-06, 2612.15274 through 2612.16868 on 2026-12-13, and 2612.23265 onward on 2026-12-20); peer-review or acceptance status was not independently established. Descriptions summarize proposed methods or reported experiments, rather than validated deployment guarantees.
 
 - [Prismata: Confining Cross-Site Prompt Injection in Web Agents](https://arxiv.org/abs/2607.08147) — Studies confinement of cross-site prompt injection in web-agent workflows.
 - [Package Hallucination Attacks on Coding Agents through Prompt Injection in Rule Files](https://arxiv.org/abs/2610.09264) — Studies dependency substitution induced through shared agent rule files.
@@ -269,6 +272,10 @@ These resources explain model behavior, fine-tuning, and supply-chain risks. Ref
 - [Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them](https://arxiv.org/abs/2612.04580) — Replays released prompt-injection benchmark episodes against independently specified attacker goals to test their verdicts, and compares how grader choice affects defense decisions.
 - [Authorizing Agent Tool Calls on Clean Model State](https://arxiv.org/abs/2612.15274) — Holds side-effecting tool calls in sessions that read untrusted data and checks their targets on the model state from before that read, at the serving layer, reporting effects on approval prompts and throughput.
 - [Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner](https://arxiv.org/abs/2612.16868) — Compares observable signals in labeled benign and malicious Python MCP server packages and measures gaps in coverage, recall, and specificity across three MCP security scanners.
+- [When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols](https://arxiv.org/abs/2612.23265) — Applies architectural prompt-injection defenses such as CaMeL and Progent to an AI-control setting where the agent's own model is the attacker, comparing them as preventers and as detection signals against a trusted model monitor.
+- [The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol](https://arxiv.org/abs/2612.25397) — Measures how often MCP servers widen a tool's schema after a host has stored an approval keyed on the tool's name, tests whether real hosts ask again, and replays existing defenses against those changes.
+- [Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents](https://arxiv.org/abs/2612.26127) — Holds injected text fixed and varies how much the user delegates to an artifact, measuring how often coding agents carry out the injected request and evaluating a system-prompt policy, a pre-write check anchored on the user's words, and out-of-band confirmation.
+- [Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation](https://arxiv.org/abs/2612.26529) — Catalogues 150 agent safety and guardrail benchmarks, analyzes why their rankings disagree and lack deployment evidence, and proposes a minimum reporting standard for results.
 
 ## Blogs and explainers
 
