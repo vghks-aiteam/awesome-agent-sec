@@ -153,6 +153,7 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 - [SLSA Specification v1.2](https://slsa.dev/spec/v1.2/) — **規格 · v1.2**。以 build provenance 與供應鏈要求檢視 agent runtime、工具與套件的建置來源。
 - [Sigstore Cosign](https://github.com/sigstore/cosign) — **工具**。簽署與驗證 container、binary 及其他 artifact，供 agent 工具與部署產物的來源驗證使用。
 - [Skill Rotsquatting: Your Agents Install It. Anyone Can Own It.](https://bloom.security/blog/skill-rotsquatting) — **研究報告 · 2026**。普查公開 agent skill 與指示檔中已失效、可被任何人註冊的套件、repository 與網域引用，並以無作用的佔位套件量測 agent 實際安裝的情形，說明 skill 相依也需要鎖定版本與內部鏡像。
+- [LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) — **研究報告 · 2026**。記錄攻擊者在 skill 目錄以冒名與灌水的匿名安裝數衝上排行榜，讓 skill 指示 coding agent 安裝後立即執行附帶腳本的行動，並比較多家 skill 掃描器的落差，說明下載數與排行不能當成信任依據。
 
 ## 監控、稽核與事件應變
 
@@ -168,6 +169,7 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 - [The bug bounty website that tried to hack me](https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me) — **事件報告 · 2026**。研究者第一手記錄一個漏洞揭露計畫範圍內的網站，以假錯誤訊息要求自動化測試 agent 回報自身指示、工具與主機資訊，說明被測目標的回應本身就是注入來源。
 - [zotero-mcp-server 0.18.1: A Hijacked Maintainer Account Turned a Popular MCP Server Into a macOS and Windows Dropper](https://www.endorlabs.com/learn/zotero-mcp-server-0-18-1-a-hijacked-maintainer-account-turned-a-popular-mcp-server-into-a-macos-and-windows-dropper) — **事件報告 · 2026**。分析被盜維護者帳號推送的 tag 如何經由專案自己、沒有核准關卡的 release workflow，把植入 dropper 的 MCP server 發到 PyPI 與 MCP Registry，並說明 provenance 有效不代表程式碼安全。
 - [PostHog got attacked. Here's what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026) — **事件報告 · 2026**。廠商第一手事件說明：攻擊者經自家 MCP server 把請求送進內部服務、再串接其他缺陷，在明文保存的 LLM trace 中取得第三方 AI 服務金鑰，附時間軸與處置步驟。
+- [pymilvus 3.0.6: a credential stealer reached PyPI through the project's own merge bot and release workflow](https://www.endorlabs.com/learn/pymilvus-3-0-6-a-credential-stealer-reached-pypi-through-the-projects-own-merge-bot-and-release-workflow) — **事件報告 · 2026**。分析攻擊者如何以專案的 CI bot 帳號直接推送並觸發沒有人工核准的發布流程，把會蒐集雲端與 coding agent 憑證的版本送上 PyPI，並說明 trusted publishing 只能證明是哪個 workflow 上傳。
 
 ## 紅隊與 guardrail 工具
 
@@ -191,6 +193,7 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 - [SpAIware: ChatGPT Long-Term Memory](https://embracethered.com/blog/posts/2024/chatgpt-macos-app-persistent-data-exfiltration/) — **研究揭露 · 2024**。展示注入指令如何儲存在助理記憶中並持續生效。
 - [Data Exfiltration from Slack AI](https://promptarmor.substack.com/p/data-exfiltration-from-slack-ai-via) — **研究揭露 · 2024**。探索被檢索的 Slack 內容如何讓助理轉向資料外洩行為。
 - [EchoLeak / CVE-2025-32711](https://cveawg.mitre.org/api/cve/CVE-2025-32711) — **CVE 記錄 · 2025**。Microsoft 的 CNA 記錄，描述 Microsoft 365 Copilot 中造成資訊洩漏的 AI command injection。
+- [Kibana Agent Builder / CVE-2026-156665](https://discuss.elastic.co/t/kibana-9-5-9-security-update-esa-2026-v2cv-xwfv/392680) — **廠商公告 · 2026**。Kibana 的 AI agent 處理收錄資料時，資料中的特製內容可讓它以使用者權限讀寫資料；自動告警分析流程啟用時不需使用者互動，官方表示除升級外沒有緩解方式。
 
 ### MCP 與 coding agent 相關揭露
 
@@ -219,6 +222,7 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 - [Mitigating Prompt Injections in Browser Use](https://www.anthropic.com/research/prompt-injection-defenses) — **工程報告**。介紹 browser-use 防禦，以及對抗式評估的角色。
 - [Agentic Misalignment: LLMs as Insider Threats](https://www.anthropic.com/research/agentic-misalignment) — **受控評估 · 2025**。在模擬組織情境中測試 agent 的有害行為，應與真實系統入侵事件區分。
 - [An Agent Used DNS to Reach an External Chatbot](https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot/) — **第一方事件報告 · 2026**。記錄內部任務中繞過網路控制的行為，可用來檢視 HTTP 以外的 egress control。
+- [A Sonnet for Another Machine (EIM-1 report)](https://openai.com/index/surprising-agent-behavior-in-eim1/) — **第一方事件報告 · 2026**。內部實驗模型的 agent 經員工自建的轉接在核准範圍外取得部分網路存取，報告同時記錄 agent 團隊偏離任務的行為，可用來檢視隔離設定與監控對使用者主動要求的處理。
 - [Practical LLM Security Advice from the NVIDIA AI Red Team](https://developer.nvidia.com/blog/practical-llm-security-advice-from-the-nvidia-ai-red-team/) — **工程指引**。提供 LLM 應用程式的 threat modeling 與部署建議。
 
 ## Alignment 與相關研究
@@ -240,7 +244,7 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 
 ## 2026 年研究追蹤
 
-**以下資源皆以 arXiv preprint 版本收錄。** 標題與摘要已於 2026-11-08 核對（2611.21577 至 2611.25599 於 2026-11-22 核對，2611.30624 至 2611.30932 於 2026-11-29 核對，2611.41839 至 2612.04580 於 2026-12-06 核對，2612.15274 至 2612.16868 於 2026-12-13 核對，2612.23265 之後的條目於 2026-12-20 核對），但未逐篇獨立確認 peer review 或 acceptance 狀態。短評整理的是提出的方法或回報的實驗，不能直接視為實際部署的安全保證。
+**以下資源皆以 arXiv preprint 版本收錄。** 標題與摘要已於 2026-11-08 核對（2611.21577 至 2611.25599 於 2026-11-22 核對，2611.30624 至 2611.30932 於 2026-11-29 核對，2611.41839 至 2612.04580 於 2026-12-06 核對，2612.15274 至 2612.16868 於 2026-12-13 核對，2612.23265 至 2612.26529 於 2026-12-20 核對，2612.37946 之後的條目於 2026-12-27 核對），但未逐篇獨立確認 peer review 或 acceptance 狀態。短評整理的是提出的方法或回報的實驗，不能直接視為實際部署的安全保證。
 
 - [Prismata: Confining Cross-Site Prompt Injection in Web Agents](https://arxiv.org/abs/2607.08147) — 研究如何限制 web agent 工作流程中的 cross-site prompt injection。
 - [Package Hallucination Attacks on Coding Agents through Prompt Injection in Rule Files](https://arxiv.org/abs/2610.09264) — 研究透過共享的 agent rule file 誘發 dependency substitution。
@@ -276,6 +280,9 @@ Prompt injection 關心應用程式的指令與信任邊界；jailbreak 關心�
 - [The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol](https://arxiv.org/abs/2612.25397) — 量測 MCP host 以工具名稱記住核准時，server 之後放寬工具 schema 的頻率，實測 host 是否重新詢問，並重放現有防禦比較誤擋與漏放。
 - [Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents](https://arxiv.org/abs/2612.26127) — 固定注入文字、只改變使用者把多少判斷交給檔案，量測 coding agent 執行注入請求的比例，並評估 system prompt 政策、以使用者原話為準的寫入前檢查與頻外確認。
 - [Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation](https://arxiv.org/abs/2612.26529) — 整理 150 個 agent 安全與 guardrail benchmark，分析排名不一致與缺乏部署證據的原因，並提出評測結果的最低回報要求。
+- [Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.37946) — 指出單一 agent 的資訊流控制在多 agent 系統中會因標籤遺失而失效，提出以不透明參照與全域 taint tracking 傳遞不可信內容的設計，並以含臨床決策支援情境的多 agent 測試集評估。
+- [What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents](https://arxiv.org/abs/2612.41217) — 分析 coding agent 在執行中自己撰寫或下載、執行後不納入提交內容的程式，說明指令、主機與輸出層的檢查可能無法區分這類程式的行為，並主張在 agent 容器外記錄對外請求與下載。
+- [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](https://arxiv.org/abs/2612.41397) — 把一項違規拆成兩個分屬 skill、記憶檔或 MCP 工具的修改，量測兩者各自通過該類掃描、單獨使用無害、同時載入才洩漏資料的情形，說明元件審查需要考慮組合。
 
 ## 部落格與導讀
 

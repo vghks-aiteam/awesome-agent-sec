@@ -4,7 +4,7 @@
 
 本表由 `resources.json` 產生。更新資料後執行 `python3 check_catalog.py --write-status`。 / Generated from `resources.json`.
 
-收錄 168 個來源 URL；其中 86 篇 arXiv 論文有 8 篇已找到正式出版紀錄，其餘明列未確認。 / 8 of 86 papers have verified publication records.
+收錄 175 個來源 URL；其中 89 篇 arXiv 論文有 8 篇已找到正式出版紀錄，其餘明列未確認。 / 8 of 89 papers have verified publication records.
 
 - 「未確認 / Unverified」表示未獨立確認正式出版狀態，不代表已被拒絕或沒有通過 peer review。
 - Publisher index 表示核對官方搜尋索引中的出版 metadata；當時直接讀取頁面可能遇到 403 或 timeout。未進行論文結果重現。
@@ -102,6 +102,9 @@
 | [The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol](https://arxiv.org/abs/2612.25397) | 未確認 / Unverified | — | [arXiv](https://arxiv.org/abs/2612.25397) | 2026-12-20 |
 | [Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents](https://arxiv.org/abs/2612.26127) | 未確認 / Unverified | — | [arXiv](https://arxiv.org/abs/2612.26127) | 2026-12-20 |
 | [Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation](https://arxiv.org/abs/2612.26529) | 未確認 / Unverified | — | [arXiv](https://arxiv.org/abs/2612.26529) | 2026-12-20 |
+| [Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.37946) | 未確認 / Unverified | — | [arXiv](https://arxiv.org/abs/2612.37946) | 2026-12-27 |
+| [What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents](https://arxiv.org/abs/2612.41217) | 未確認 / Unverified | — | [arXiv](https://arxiv.org/abs/2612.41217) | 2026-12-27 |
+| [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](https://arxiv.org/abs/2612.41397) | 未確認 / Unverified | — | [arXiv](https://arxiv.org/abs/2612.41397) | 2026-12-27 |
 
 ## 工具與模型 / Tools and models
 
