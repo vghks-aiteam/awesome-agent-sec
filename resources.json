@@ -1883,6 +1883,79 @@
       ],
       "arxiv_id": "2612.26529",
       "publication_status": "unverified"
+    },
+    {
+      "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "kind": "reference",
+      "checked_on": "2026-12-27",
+      "evidence_urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+        "https://venturebeat.com/ai/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added"
+      ]
+    },
+    {
+      "title": "pymilvus 3.0.6: a credential stealer reached PyPI through the project's own merge bot and release workflow",
+      "url": "https://www.endorlabs.com/learn/pymilvus-3-0-6-a-credential-stealer-reached-pypi-through-the-projects-own-merge-bot-and-release-workflow",
+      "kind": "reference",
+      "checked_on": "2026-12-27",
+      "evidence_urls": [
+        "https://www.endorlabs.com/learn/pymilvus-3-0-6-a-credential-stealer-reached-pypi-through-the-projects-own-merge-bot-and-release-workflow",
+        "https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md"
+      ]
+    },
+    {
+      "title": "Kibana Agent Builder / CVE-2026-156665",
+      "url": "https://discuss.elastic.co/t/kibana-9-5-9-security-update-esa-2026-v2cv-xwfv/392680",
+      "kind": "reference",
+      "checked_on": "2026-12-27",
+      "evidence_urls": [
+        "https://discuss.elastic.co/t/kibana-9-5-9-security-update-esa-2026-v2cv-xwfv/392680"
+      ]
+    },
+    {
+      "title": "A Sonnet for Another Machine (EIM-1 report)",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "kind": "reference",
+      "checked_on": "2026-12-27",
+      "evidence_urls": [
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "https://www.unite.ai/openai-pauses-internal-model-after-agents-pursue-self-selected-goals/"
+      ]
+    },
+    {
+      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+      "url": "https://arxiv.org/abs/2612.37946",
+      "kind": "paper",
+      "checked_on": "2026-12-27",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.37946"
+      ],
+      "arxiv_id": "2612.37946",
+      "publication_status": "unverified"
+    },
+    {
+      "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+      "url": "https://arxiv.org/abs/2612.41217",
+      "kind": "paper",
+      "checked_on": "2026-12-27",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.41217"
+      ],
+      "arxiv_id": "2612.41217",
+      "publication_status": "unverified"
+    },
+    {
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.41397",
+      "kind": "paper",
+      "checked_on": "2026-12-27",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.41397"
+      ],
+      "arxiv_id": "2612.41397",
+      "publication_status": "unverified"
     }
   ]
 }
